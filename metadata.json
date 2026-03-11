@@ -1,0 +1,7 @@
+{
+  "name": "DealFlow AI",
+  "description": "A comprehensive real estate wholesaling platform with AI-powered property evaluation, skip tracing, and deal management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
